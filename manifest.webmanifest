@@ -4,7 +4,14 @@
  "lang": "es",
  "start_url": "./",
  "scope": "./",
- "display": "standalone",
+ "id": "./",
+ "description": "Karaoke personal con letra sincronizada",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
  "background_color": "#531B24",
  "theme_color": "#531B24",
  "icons": [
