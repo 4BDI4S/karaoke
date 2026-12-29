@@ -4,7 +4,7 @@
  "lang": "es",
  "start_url": "./",
  "scope": "./",
- "id": "./",
+ "id": "/karaoke/",
  "description": "Karaoke personal con letra sincronizada",
  "display": "fullscreen",
  "display_override": [
@@ -24,7 +24,13 @@
    "src": "icono-512.png",
    "sizes": "512x512",
    "type": "image/png",
-   "purpose": "any maskable"
+   "purpose": "any"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
   }
  ]
 }
